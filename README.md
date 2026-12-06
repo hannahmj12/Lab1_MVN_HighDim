@@ -93,7 +93,7 @@ parts 5.2-5.3 average over B = 100 Monte-Carlo replications. Errors are squared 
 | Graphical lasso | 3.17e-04 | 4.63e-04 | 2.14e-04 | 2.49e-04 | 69.6 |
 | True Σ (reference) | n/a | n/a | n/a | n/a | 104.3 |
 
-*How to read this:* In-sample error is measured against the training sample covariance, so the MLE scores 0
+In-sample error is measured against the training sample covariance, so the MLE scores 0
 by definition. This illustrates overfitting, not accuracy. Out-of-sample error is measured against the true Σ,
 and MSE = Bias² + Variance (verified numerically in the script).
 
